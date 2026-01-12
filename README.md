@@ -24,9 +24,3 @@ A modern React.js application for managing employee data with authentication, CR
 - **React Hot Toast** - Notifications
 - **Vite** - Build tool and development server
 
-## Installation & Setup
-
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/yourusername/employee-management-dashboard.git
-   cd employee-management-dashboard
